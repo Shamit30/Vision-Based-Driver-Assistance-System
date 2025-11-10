@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Streamlit Debugger",
+      "type": "python",
+      "request": "launch",
+      "program": "${workspaceFolder}/venv/bin/streamlit",
+      "args": [
+        "run",
+        "${workspaceFolder}/app/streamlit_app.py"
+      ],
+      "console": "integratedTerminal",
+      "justMyCode": false,
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}"
+      }
+    }
+  ]
+}
